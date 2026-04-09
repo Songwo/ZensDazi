@@ -1,0 +1,80 @@
+- generic [active] [ref=e1]:
+  - main [ref=e649]:
+    - generic [ref=e651]:
+      - link "ZensDaZi ZensDaZi Article Typing Studio" [ref=e652] [cursor=pointer]:
+        - /url: /
+        - img "ZensDaZi" [ref=e654]
+        - generic [ref=e655]:
+          - generic [ref=e656]: ZensDaZi
+          - generic [ref=e657]: Article Typing Studio
+      - navigation [ref=e658]:
+        - link "首页" [ref=e659] [cursor=pointer]:
+          - /url: /
+        - link "文章库" [ref=e660] [cursor=pointer]:
+          - /url: /library
+        - link "关于" [ref=e661] [cursor=pointer]:
+          - /url: /about
+        - link "练习记录" [ref=e662] [cursor=pointer]:
+          - /url: /history
+      - generic [ref=e663]:
+        - link "登录" [ref=e664] [cursor=pointer]:
+          - /url: /login
+        - button "深色" [ref=e665] [cursor=pointer]:
+          - img [ref=e666]
+          - text: 深色
+    - generic [ref=e668]:
+      - generic [ref=e669]:
+        - generic [ref=e670]:
+          - generic [ref=e671]: About ZensDaZi
+          - heading "一个更接近真实录入场景的文章打字练习网站。" [level=1] [ref=e672]
+          - paragraph [ref=e673]: ZensDaZi 希望把“打字练习”从机械、碎片化的随机词输入，重新带回到真实内容输入场景。 你面对的是完整文章、自然段落、真实标点和中英混排节奏，因此训练的不只是手速，更是持续输入时的专注、稳定和语言切换能力。
+          - generic [ref=e674]:
+            - link "去文章库开始练习" [ref=e675] [cursor=pointer]:
+              - /url: /library
+            - link "进入管理后台" [ref=e676] [cursor=pointer]:
+              - /url: /admin
+        - generic [ref=e677]:
+          - generic [ref=e678]:
+            - img [ref=e679]
+            - text: 网站定位
+          - generic [ref=e682]:
+            - paragraph [ref=e683]: 适合想提升中文录入、英文输入、混排处理、日常办公录入效率的人。
+            - paragraph [ref=e684]: 它不是比赛型单词冲刺工具，而是围绕更真实的文章阅读与录入节奏设计。
+            - paragraph [ref=e685]: 如果你平时会写文档、做内容编辑、整理资料或进行中英文切换输入，这类训练会更贴近实际使用场景。
+      - generic [ref=e686]:
+        - generic [ref=e687]:
+          - img [ref=e689]
+          - generic [ref=e692]: 真实文章训练
+          - generic [ref=e693]: 不是随机词拼接，而是围绕真实文章建立输入节奏，覆盖中文、英文和中英混排。
+        - generic [ref=e694]:
+          - img [ref=e696]
+          - generic [ref=e698]: 兼容中文输入法
+          - generic [ref=e699]: 针对 IME composition 做了处理，按最终上屏字符统计，更贴近日常录入体验。
+        - generic [ref=e700]:
+          - img [ref=e702]
+          - generic [ref=e705]: 练习与测试并行
+          - generic [ref=e706]: 既能沉浸式练习整篇文章，也能切换测试模式看速度、准确率和完成度。
+      - generic [ref=e707]:
+        - generic [ref=e708]:
+          - generic [ref=e709]:
+            - img [ref=e710]
+            - text: 使用方式
+          - generic [ref=e714]:
+            - generic [ref=e715]:
+              - generic [ref=e716]: "01"
+              - text: 先在文章库里按语言、分类、难度和篇幅筛选适合的文章。
+            - generic [ref=e717]:
+              - generic [ref=e718]: "02"
+              - text: 进入练习页后，按段落或全文进行输入，观察当前字符、当前段和输入状态提示。
+            - generic [ref=e719]:
+              - generic [ref=e720]: "03"
+              - text: 完成后查看结果和历史记录，持续对比速度、准确率、错误数与日常练习量。
+        - generic [ref=e721]:
+          - generic [ref=e722]:
+            - img [ref=e723]
+            - text: 为什么这个网站更适合长期练习
+          - generic [ref=e725]:
+            - paragraph [ref=e726]: 随机词训练适合短时间冲速度，但不一定能反映真实输入环境里的节奏切换、标点处理和长段落稳定性。
+            - paragraph [ref=e727]: ZensDaZi 强调完整文章输入，让你练到的是更接近工作、学习和写作场景中的持续录入能力。
+            - paragraph [ref=e728]: 同时配合历史记录、测试模式、虚拟键盘提示和打字状态反馈，可以更清晰地知道自己的问题到底出在速度、错误率，还是节奏控制上。
+  - alert [ref=e200]

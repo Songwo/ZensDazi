@@ -1,0 +1,105 @@
+- generic [active] [ref=e1]:
+  - alert [ref=e103]
+  - main [ref=e104]:
+    - generic [ref=e106]:
+      - link "ZensDaZi ZensDaZi Article Typing Studio" [ref=e107] [cursor=pointer]:
+        - /url: /
+        - img "ZensDaZi" [ref=e109]
+        - generic [ref=e110]:
+          - generic [ref=e111]: ZensDaZi
+          - generic [ref=e112]: Article Typing Studio
+      - navigation [ref=e113]:
+        - link "首页" [ref=e114] [cursor=pointer]:
+          - /url: /
+        - link "文章库" [ref=e115] [cursor=pointer]:
+          - /url: /library
+        - link "关于" [ref=e116] [cursor=pointer]:
+          - /url: /about
+        - link "练习记录" [ref=e117] [cursor=pointer]:
+          - /url: /history
+      - generic [ref=e118]:
+        - link "登录" [ref=e119] [cursor=pointer]:
+          - /url: /login
+        - button "深色" [ref=e120] [cursor=pointer]:
+          - img [ref=e121]
+          - text: 深色
+    - generic [ref=e123]:
+      - generic [ref=e124]:
+        - generic [ref=e125]:
+          - generic [ref=e126]: 面向真实文章的打字训练
+          - heading "让中文、英文和中英混排，回到真实录入场景里练。" [level=1] [ref=e127]
+          - paragraph [ref=e128]: ZensDaZi 不是随机词拼接器，而是以文章为核心的沉浸式打字练习平台。支持段落练习、全文练习、限时测试、虚拟键盘提示与历史记录分析。
+          - generic [ref=e129]:
+            - link "开始练习" [ref=e130] [cursor=pointer]:
+              - /url: /library
+            - link "文章测试" [ref=e131] [cursor=pointer]:
+              - /url: /practice/mixed-team-memo?mode=test
+            - link "了解网站" [ref=e132] [cursor=pointer]:
+              - /url: /about
+          - generic [ref=e133]:
+            - generic [ref=e134]:
+              - generic [ref=e135]: 文章练习
+              - generic [ref=e136]: 10+ 篇
+              - generic [ref=e137]: 中文 / 英文 / 混排
+            - generic [ref=e138]:
+              - generic [ref=e139]: 输入兼容
+              - generic [ref=e140]: IME Ready
+              - generic [ref=e141]: composition 上屏处理
+            - generic [ref=e142]:
+              - generic [ref=e143]: 训练方式
+              - generic [ref=e144]: Practice + Test
+              - generic [ref=e145]: 支持段落与限时模式
+        - complementary [ref=e146]:
+          - generic [ref=e147]:
+            - generic [ref=e148]:
+              - generic [ref=e149]:
+                - img [ref=e150]
+                - text: 今日目标
+              - generic [ref=e154]: 0%
+              - generic [ref=e155]: 今日已练习 0 / 20 分钟
+            - generic [ref=e156]:
+              - generic [ref=e157]:
+                - img [ref=e158]
+                - text: 积分排行榜
+              - generic [ref=e165]: 还没有可展示的排行榜数据
+              - link "查看完整榜单" [ref=e167] [cursor=pointer]:
+                - /url: /leaderboard
+      - generic [ref=e168]:
+        - generic [ref=e169]:
+          - generic [ref=e170]:
+            - heading "最近练习" [level=3] [ref=e171]:
+              - img [ref=e172]
+              - text: 最近练习
+            - paragraph [ref=e175]: 从最近结果继续，或者回到文章库挑一篇新的。
+          - generic [ref=e177]: 你还没有任何练习记录。建议先从文章库选择一篇短文开始，熟悉当前字符高亮和中文输入法兼容逻辑。
+        - generic [ref=e178]:
+          - generic [ref=e179]:
+            - heading "推荐起步文章" [level=3] [ref=e180]:
+              - img [ref=e181]
+              - text: 推荐起步文章
+            - paragraph [ref=e183]: 选择更接近真实录入节奏的文章，而不是机械短句。
+          - generic [ref=e184]:
+            - generic [ref=e185]:
+              - generic [ref=e186]:
+                - generic [ref=e187]: 团队备忘：Ship with Clarity
+                - generic [ref=e188]: 科技 · 高级 · 2 分钟
+              - link "练习" [ref=e189] [cursor=pointer]:
+                - /url: /practice/mixed-team-memo?mode=practice
+            - generic [ref=e190]:
+              - generic [ref=e191]:
+                - generic [ref=e192]: 练习的纪律
+                - generic [ref=e193]: 励志 · 高级 · 1 分钟
+              - link "练习" [ref=e194] [cursor=pointer]:
+                - /url: /practice/classic-discipline?mode=practice
+            - generic [ref=e195]:
+              - generic [ref=e196]:
+                - generic [ref=e197]: Systems Need Rhythm
+                - generic [ref=e198]: 科技 · 中级 · 2 分钟
+              - link "练习" [ref=e199] [cursor=pointer]:
+                - /url: /practice/systems-and-rhythm?mode=practice
+      - generic [ref=e200]:
+        - generic [ref=e201]:
+          - img [ref=e202]
+          - text: 最近浏览的文章
+        - link "城市清晨的慢光" [ref=e205] [cursor=pointer]:
+          - /url: /practice/slow-morning-city?mode=practice

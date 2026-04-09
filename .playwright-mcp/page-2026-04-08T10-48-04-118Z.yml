@@ -1,0 +1,86 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e4]:
+      - link "ZensDaZi ZensDaZi Article Typing Studio" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img "ZensDaZi" [ref=e7]
+        - generic [ref=e8]:
+          - generic [ref=e9]: ZensDaZi
+          - generic [ref=e10]: Article Typing Studio
+      - navigation [ref=e11]:
+        - link "首页" [ref=e12] [cursor=pointer]:
+          - /url: /
+        - link "文章库" [ref=e13] [cursor=pointer]:
+          - /url: /library
+        - link "关于" [ref=e14] [cursor=pointer]:
+          - /url: /about
+        - link "练习记录" [ref=e15] [cursor=pointer]:
+          - /url: /history
+        - link "后台管理" [ref=e16] [cursor=pointer]:
+          - /url: /admin
+      - generic [ref=e17]:
+        - button "退出" [ref=e19] [cursor=pointer]
+        - button "深色" [ref=e20] [cursor=pointer]:
+          - img [ref=e21]
+          - text: 深色
+    - generic [ref=e23]:
+      - generic [ref=e25]:
+        - generic [ref=e26]:
+          - generic [ref=e27]: Admin Users
+          - heading "用户管理" [level=1] [ref=e28]
+          - paragraph [ref=e29]: 这里先提供第一版平台用户视图：查看用户身份、登录来源、角色、状态、注册时间和当前活跃会话，为后续封禁、积分和学习进度管理打基础。
+        - generic [ref=e30]:
+          - generic [ref=e31]: 当前管理员 ZensDaZi Superadmin
+          - generic [ref=e32]:
+            - link "文章管理" [ref=e33] [cursor=pointer]:
+              - /url: /admin/articles
+            - link "前台文章库" [ref=e34] [cursor=pointer]:
+              - /url: /library
+            - button "退出登录" [ref=e36] [cursor=pointer]
+      - generic [ref=e37]:
+        - generic [ref=e39]:
+          - generic [ref=e40]:
+            - generic [ref=e41]: 总用户数
+            - generic [ref=e42]: "1"
+            - generic [ref=e43]: 已进入统一账号体系的平台注册用户
+          - img [ref=e45]
+        - generic [ref=e51]:
+          - generic [ref=e52]:
+            - generic [ref=e53]: 管理员
+            - generic [ref=e54]: "1"
+            - generic [ref=e55]: 具有后台访问权限的账号数量
+          - img [ref=e57]
+        - generic [ref=e61]:
+          - generic [ref=e62]:
+            - generic [ref=e63]: 封禁账号
+            - generic [ref=e64]: "0"
+            - generic [ref=e65]: 当前被停用或拦截登录的用户数量
+          - img [ref=e67]
+        - generic [ref=e71]:
+          - generic [ref=e72]:
+            - generic [ref=e73]: 活跃会话
+            - generic [ref=e74]: "0"
+            - generic [ref=e75]: 已接入 0 种登录来源
+          - img [ref=e77]
+      - generic [ref=e79]:
+        - generic [ref=e80]:
+          - generic [ref=e81]:
+            - heading "平台用户列表" [level=3] [ref=e82]
+            - paragraph [ref=e83]: 展示角色、状态、登录来源、注册时间与当前在线会话概况。
+          - link "内容管理" [ref=e85] [cursor=pointer]:
+            - /url: /admin/articles
+        - generic [ref=e89]:
+          - generic [ref=e90]:
+            - generic [ref=e91]: ZensDaZi Superadmin
+            - generic [ref=e92]: ADMIN
+            - generic [ref=e93]: ACTIVE
+            - generic [ref=e94]: 未绑定
+            - generic [ref=e95]: 离线
+          - generic [ref=e96]: superadmin@zensdazi.local
+          - generic [ref=e97]:
+            - generic [ref=e98]: 注册于 4月8日 10:41
+            - generic [ref=e99]: 最近资料更新 4月8日 10:41
+            - generic [ref=e100]: 绑定账号 0
+            - generic [ref=e101]: 有效会话 0
+          - generic [ref=e102]: 登录来源：暂无
+  - alert [ref=e103]

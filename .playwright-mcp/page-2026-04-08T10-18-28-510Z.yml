@@ -1,0 +1,56 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e4]:
+      - link "ZensDaZi ZensDaZi Article Typing Studio" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img "ZensDaZi" [ref=e7]
+        - generic [ref=e8]:
+          - generic [ref=e9]: ZensDaZi
+          - generic [ref=e10]: Article Typing Studio
+      - navigation [ref=e11]:
+        - link "首页" [ref=e12] [cursor=pointer]:
+          - /url: /
+        - link "文章库" [ref=e13] [cursor=pointer]:
+          - /url: /library
+        - link "关于" [ref=e14] [cursor=pointer]:
+          - /url: /about
+        - link "练习记录" [ref=e15] [cursor=pointer]:
+          - /url: /history
+      - generic [ref=e16]:
+        - link "登录" [ref=e17] [cursor=pointer]:
+          - /url: /login
+        - button "深色" [ref=e18] [cursor=pointer]:
+          - img [ref=e19]
+          - text: 深色
+    - generic [ref=e21]:
+      - generic [ref=e22]:
+        - generic [ref=e23]: Admin Access
+        - heading "进入 ZensDaZi 管理后台" [level=1] [ref=e24]
+        - paragraph [ref=e25]: 后台改为独立超级管理员凭证登录。输入环境变量中配置的账号和密码，即可进入内容与用户管理中心。
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - generic [ref=e28]: 认证策略
+            - paragraph [ref=e29]: "使用 Auth.js `Credentials` provider 校验用户名和密码，密码以 `scrypt` 哈希形式保存在环境变量中。"
+          - generic [ref=e30]:
+            - generic [ref=e31]: 当前登录账号
+            - paragraph [ref=e32]: 用户名：superadmin
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - heading "管理员登录" [level=3] [ref=e35]
+          - paragraph [ref=e36]: 使用环境变量中配置的超级管理员账号登录后台。
+        - generic [ref=e37]:
+          - generic [ref=e38]:
+            - generic [ref=e39]: 账号
+            - textbox "账号" [ref=e40]: superadmin
+          - generic [ref=e41]:
+            - generic [ref=e42]: 密码
+            - textbox "密码" [ref=e43]
+          - button "使用账号密码进入后台" [ref=e44] [cursor=pointer]:
+            - img [ref=e45]
+            - text: 使用账号密码进入后台
+        - generic [ref=e48]:
+          - generic [ref=e49]:
+            - img [ref=e50]
+            - text: 环境变量要求
+          - paragraph [ref=e53]: "建议同时配置 `AUTH_SUPERADMIN_NAME` 与 `AUTH_SUPERADMIN_EMAIL`，用于后台显示和 Prisma 用户同步。`AUTH_ADMIN_EMAILS` 仍可继续授予普通 OAuth 账号后台角色。"
+  - alert [ref=e54]

@@ -1,0 +1,262 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum UserRole {
+  USER
+  ADMIN
+}
+
+enum UserStatus {
+  ACTIVE
+  BLOCKED
+}
+
+enum CustomArticleSubmissionStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+model User {
+  id                  String                    @id @default(cuid())
+  name                String?
+  email               String?                   @unique
+  emailVerified       DateTime?
+  image               String?
+  bio                 String?
+  headline            String?
+  role                UserRole                  @default(USER)
+  status              UserStatus                @default(ACTIVE)
+  twoFactorEnabled    Boolean                   @default(false)
+  twoFactorSecret     String?
+  twoFactorCreatedAt  DateTime?
+  creditBalance       Int                       @default(0)
+  vipExpiresAt        DateTime?
+  createdAt           DateTime                  @default(now())
+  updatedAt           DateTime                  @updatedAt
+  accounts            Account[]
+  sessions            Session[]
+  credential          UserCredential?
+  typingRecords       TypingRecord[]
+  preference          UserPreference?
+  articleStates       UserArticleState[]
+  comments            ArticleComment[]
+  customSubmissions   CustomArticleSubmission[] @relation("SubmissionAuthor")
+  reviewedSubmissions CustomArticleSubmission[] @relation("SubmissionReviewer")
+  accessCardsCreated  AccessCard[]              @relation("AccessCardCreator")
+  accessCardRedemptions AccessCardRedemption[]
+
+  @@index([role])
+  @@index([status])
+  @@index([createdAt])
+  @@index([vipExpiresAt])
+}
+
+model Account {
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String?
+  access_token      String?
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String?
+  session_state     String?
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+  user              User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([provider, providerAccountId])
+  @@index([userId])
+}
+
+model Session {
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([sessionToken])
+  @@index([userId])
+  @@index([expires])
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+}
+
+model UserCredential {
+  userId       String   @id
+  passwordHash String
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model ArticleRecord {
+  id               String   @id
+  title            String
+  content          String
+  language         String
+  category         String
+  difficulty       String
+  source           String
+  author           String
+  description      String
+  wordCount        Int
+  estimatedMinutes Int
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+  tags             String?
+  isBuiltIn        Boolean  @default(false)
+
+  @@index([language])
+  @@index([category])
+  @@index([difficulty])
+  @@index([createdAt])
+}
+
+model ArticleComment {
+  id           String   @id @default(cuid())
+  articleId    String
+  articleTitle String
+  userId       String
+  content      String
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([articleId, createdAt])
+  @@index([userId, createdAt])
+}
+
+model TypingRecord {
+  id                 String   @id @default(cuid())
+  userId             String
+  articleId          String
+  articleTitle       String
+  articleDescription String?
+  articleAuthor      String?
+  articleSource      String?
+  mode               String
+  language           String
+  preset             String
+  completed          Boolean
+  durationMs         Int
+  cpm                Int
+  wpm                Int
+  accuracy           Float
+  progress           Float
+  correctChars       Int
+  typedChars         Int
+  totalChars         Int
+  mistakeCount       Int
+  brokeBest          Boolean
+  paragraphStats     Json
+  errorHeatmap       Json
+  startedAt          DateTime
+  finishedAt         DateTime
+  createdAt          DateTime @default(now())
+  user               User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, finishedAt])
+  @@index([userId, articleId, mode, preset])
+  @@index([createdAt])
+}
+
+model UserPreference {
+  userId           String   @id
+  dailyGoalMinutes Int      @default(20)
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+  user             User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model UserArticleState {
+  id              String   @id @default(cuid())
+  userId          String
+  articleId       String
+  isFavorite      Boolean  @default(false)
+  lastViewedAt    DateTime?
+  lastPracticedAt DateTime?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+  user            User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, articleId])
+  @@index([userId, isFavorite])
+  @@index([userId, lastViewedAt])
+  @@index([userId, lastPracticedAt])
+}
+
+model CustomArticleSubmission {
+  id               String                        @id @default(cuid())
+  userId           String
+  title            String
+  content          String
+  language         String
+  category         String
+  difficulty       String
+  author           String
+  description      String
+  wordCount        Int
+  estimatedMinutes Int
+  status           CustomArticleSubmissionStatus @default(PENDING)
+  reviewedById     String?
+  reviewedAt       DateTime?
+  createdAt        DateTime                      @default(now())
+  updatedAt        DateTime                      @updatedAt
+  user             User                          @relation("SubmissionAuthor", fields: [userId], references: [id], onDelete: Cascade)
+  reviewer         User?                         @relation("SubmissionReviewer", fields: [reviewedById], references: [id], onDelete: SetNull)
+
+  @@index([userId, status])
+  @@index([status, createdAt])
+  @@index([reviewedById])
+}
+
+model AccessCard {
+  id             String                 @id @default(cuid())
+  code           String                 @unique
+  title          String
+  description    String?
+  creditAmount   Int                    @default(0)
+  vipDays        Int                    @default(0)
+  maxRedemptions Int                    @default(1)
+  redeemedCount  Int                    @default(0)
+  expiresAt      DateTime?
+  isActive       Boolean                @default(true)
+  createdById    String?
+  createdAt      DateTime               @default(now())
+  updatedAt      DateTime               @updatedAt
+  creator        User?                  @relation("AccessCardCreator", fields: [createdById], references: [id], onDelete: SetNull)
+  redemptions    AccessCardRedemption[]
+
+  @@index([isActive, expiresAt])
+  @@index([createdById])
+}
+
+model AccessCardRedemption {
+  id           String     @id @default(cuid())
+  accessCardId String
+  userId       String
+  redeemedAt   DateTime   @default(now())
+  accessCard   AccessCard @relation(fields: [accessCardId], references: [id], onDelete: Cascade)
+  user         User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([accessCardId, userId])
+  @@index([userId, redeemedAt])
+}

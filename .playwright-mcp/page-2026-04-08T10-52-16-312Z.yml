@@ -1,0 +1,283 @@
+- generic [active] [ref=e1]:
+  - alert [ref=e54]
+  - main [ref=e55]:
+    - generic [ref=e57]:
+      - link "ZensDaZi ZensDaZi Article Typing Studio" [ref=e58] [cursor=pointer]:
+        - /url: /
+        - img "ZensDaZi" [ref=e60]
+        - generic [ref=e61]:
+          - generic [ref=e62]: ZensDaZi
+          - generic [ref=e63]: Article Typing Studio
+      - navigation [ref=e64]:
+        - link "首页" [ref=e65] [cursor=pointer]:
+          - /url: /
+        - link "文章库" [ref=e66] [cursor=pointer]:
+          - /url: /library
+        - link "关于" [ref=e67] [cursor=pointer]:
+          - /url: /about
+        - link "练习记录" [ref=e68] [cursor=pointer]:
+          - /url: /history
+        - link "后台管理" [ref=e69] [cursor=pointer]:
+          - /url: /admin
+      - generic [ref=e70]:
+        - generic [ref=e71]:
+          - img [ref=e73]
+          - generic [ref=e76]:
+            - generic [ref=e77]: ZensDaZi Superadmin
+            - generic [ref=e78]: 管理员
+        - button "退出" [ref=e80] [cursor=pointer]
+        - button "深色" [ref=e81] [cursor=pointer]:
+          - img [ref=e82]
+          - text: 深色
+    - generic [ref=e84]:
+      - generic [ref=e86]:
+        - generic [ref=e87]:
+          - generic [ref=e88]: Admin Center
+          - heading "内容管理中心" [level=1] [ref=e89]
+          - paragraph [ref=e90]: 集中管理文章录入、数据库内容与内置文章同步。后台访问权限现在由统一用户角色控制，后续用户管理与积分模块也会继续接入这里。
+        - generic [ref=e91]:
+          - generic [ref=e92]: 当前管理员 ZensDaZi Superadmin
+          - generic [ref=e93]:
+            - link "用户管理" [ref=e94] [cursor=pointer]:
+              - /url: /admin/users
+            - link "返回文章库" [ref=e95] [cursor=pointer]:
+              - /url: /library
+            - link "网站介绍" [ref=e96] [cursor=pointer]:
+              - /url: /about
+            - button "退出登录" [ref=e98] [cursor=pointer]
+      - generic [ref=e99]:
+        - generic [ref=e101]:
+          - generic [ref=e102]:
+            - generic [ref=e103]: 总文章数
+            - generic [ref=e104]: "10"
+            - generic [ref=e105]: 当前数据库可用于练习与测试
+          - img [ref=e107]
+        - generic [ref=e110]:
+          - generic [ref=e111]:
+            - generic [ref=e112]: 内置文章
+            - generic [ref=e113]: "10"
+            - generic [ref=e114]: 来自 data/articles.json 的同步内容
+          - img [ref=e116]
+        - generic [ref=e119]:
+          - generic [ref=e120]:
+            - generic [ref=e121]: 自建文章
+            - generic [ref=e122]: "0"
+            - generic [ref=e123]: 后台直接新增与维护
+          - img [ref=e125]
+        - generic [ref=e129]:
+          - generic [ref=e130]:
+            - generic [ref=e131]: 总字/词量
+            - generic [ref=e132]: "1659"
+            - generic [ref=e133]: 最近新增：团队备忘：Ship with Clarity
+          - img [ref=e135]
+      - generic [ref=e139]:
+        - generic [ref=e141]:
+          - generic [ref=e142]:
+            - heading "新增文章" [level=3] [ref=e143]
+            - paragraph [ref=e144]: 支持中文、英文和中英混排文章，保存后即可出现在练习与测试页面。
+          - generic [ref=e145]:
+            - generic [ref=e146]:
+              - generic [ref=e147]: 标题
+              - textbox [ref=e148]
+            - generic [ref=e149]:
+              - generic [ref=e150]: 简介
+              - textbox [ref=e151]: 来自数据库文章库。
+            - generic [ref=e152]:
+              - generic [ref=e153]:
+                - generic [ref=e154]: 语言
+                - combobox [ref=e155]:
+                  - option "中文" [selected]
+                  - option "英文"
+                  - option "中英混排"
+              - generic [ref=e156]:
+                - generic [ref=e157]: 难度
+                - combobox [ref=e158]:
+                  - option "初级"
+                  - option "中级" [selected]
+                  - option "高级"
+            - generic [ref=e159]:
+              - generic [ref=e160]:
+                - generic [ref=e161]: 分类
+                - combobox [ref=e162]:
+                  - option "散文"
+                  - option "新闻"
+                  - option "科技"
+                  - option "励志"
+                  - option "经典名篇"
+                  - option "自定义" [selected]
+              - generic [ref=e163]:
+                - generic [ref=e164]: 作者
+                - textbox [ref=e165]: 后台录入
+            - generic [ref=e166]:
+              - generic [ref=e167]:
+                - generic [ref=e168]: 来源
+                - textbox [ref=e169]: 管理后台
+              - generic [ref=e170]:
+                - generic [ref=e171]: 标签
+                - textbox "用逗号分隔" [ref=e172]
+            - generic [ref=e173]:
+              - generic [ref=e174]: 正文
+              - textbox [ref=e175]
+            - button "保存到数据库" [ref=e176] [cursor=pointer]
+        - generic [ref=e177]:
+          - generic [ref=e178]:
+            - generic [ref=e179]:
+              - generic [ref=e180]:
+                - heading "快捷操作" [level=3] [ref=e181]
+                - paragraph [ref=e182]: 常用内容维护入口集中在这里。
+              - generic [ref=e183]:
+                - link "查看用户" [ref=e184] [cursor=pointer]:
+                  - /url: /admin/users
+                - button "导入内置示例文章" [ref=e186] [cursor=pointer]
+            - generic [ref=e187]:
+              - link "查看前台文章库" [ref=e188] [cursor=pointer]:
+                - /url: /library
+              - link "查看练习记录" [ref=e189] [cursor=pointer]:
+                - /url: /history
+              - link "查看网站介绍" [ref=e190] [cursor=pointer]:
+                - /url: /about
+          - generic [ref=e191]:
+            - generic [ref=e192]:
+              - heading "数据库文章列表" [level=3] [ref=e193]
+              - paragraph [ref=e194]: 当前共 10 篇，可直接用于练习与测试。
+            - generic [ref=e195]:
+              - generic [ref=e197]:
+                - generic [ref=e198]:
+                  - generic [ref=e199]:
+                    - generic [ref=e200]: 团队备忘：Ship with Clarity
+                    - generic [ref=e201]: 内置
+                    - generic [ref=e202]: mixed
+                    - generic [ref=e203]: 科技
+                    - generic [ref=e204]: 高级
+                  - generic [ref=e205]: 包含英文句子与中文解释，适合高级混排练习。
+                  - generic [ref=e206]: 115 字 / 词 · 2 分钟 · 创建于 3月30日 08:00
+                - generic [ref=e207]:
+                  - link "练习" [ref=e208] [cursor=pointer]:
+                    - /url: /practice/mixed-team-memo?mode=practice
+                  - button "删除" [ref=e210] [cursor=pointer]
+              - generic [ref=e212]:
+                - generic [ref=e213]:
+                  - generic [ref=e214]:
+                    - generic [ref=e215]: 练习的纪律
+                    - generic [ref=e216]: 内置
+                    - generic [ref=e217]: zh
+                    - generic [ref=e218]: 励志
+                    - generic [ref=e219]: 高级
+                  - generic [ref=e220]: 适合较长时间训练的中文文章，强调节奏与复盘。
+                  - generic [ref=e221]: 201 字 / 词 · 1 分钟 · 创建于 3月27日 08:00
+                - generic [ref=e222]:
+                  - link "练习" [ref=e223] [cursor=pointer]:
+                    - /url: /practice/classic-discipline?mode=practice
+                  - button "删除" [ref=e225] [cursor=pointer]
+              - generic [ref=e227]:
+                - generic [ref=e228]:
+                  - generic [ref=e229]:
+                    - generic [ref=e230]: Systems Need Rhythm
+                    - generic [ref=e231]: 内置
+                    - generic [ref=e232]: en
+                    - generic [ref=e233]: 科技
+                    - generic [ref=e234]: 中级
+                  - generic [ref=e235]: 更偏专业表达的英文文章，适合中级用户测试稳定速度。
+                  - generic [ref=e236]: 83 字 / 词 · 2 分钟 · 创建于 3月24日 08:00
+                - generic [ref=e237]:
+                  - link "练习" [ref=e238] [cursor=pointer]:
+                    - /url: /practice/systems-and-rhythm?mode=practice
+                  - button "删除" [ref=e240] [cursor=pointer]
+              - generic [ref=e242]:
+                - generic [ref=e243]:
+                  - generic [ref=e244]:
+                    - generic [ref=e245]: Evening Notes in a Library
+                    - generic [ref=e246]: 内置
+                    - generic [ref=e247]: en
+                    - generic [ref=e248]: 散文
+                    - generic [ref=e249]: 初级
+                  - generic [ref=e250]: 适合英文入门训练的短文，单词常见，段落清楚。
+                  - generic [ref=e251]: 97 字 / 词 · 3 分钟 · 创建于 3月21日 08:00
+                - generic [ref=e252]:
+                  - link "练习" [ref=e253] [cursor=pointer]:
+                    - /url: /practice/library-evening-english?mode=practice
+                  - button "删除" [ref=e255] [cursor=pointer]
+              - generic [ref=e257]:
+                - generic [ref=e258]:
+                  - generic [ref=e259]:
+                    - generic [ref=e260]: 绿色算力观察
+                    - generic [ref=e261]: 内置
+                    - generic [ref=e262]: zh
+                    - generic [ref=e263]: 新闻
+                    - generic [ref=e264]: 中级
+                  - generic [ref=e265]: 新闻体裁中文文章，句式规整，适合测试模式。
+                  - generic [ref=e266]: 180 字 / 词 · 1 分钟 · 创建于 3月18日 08:00
+                - generic [ref=e267]:
+                  - link "练习" [ref=e268] [cursor=pointer]:
+                    - /url: /practice/news-green-computing?mode=practice
+                  - button "删除" [ref=e270] [cursor=pointer]
+              - generic [ref=e272]:
+                - generic [ref=e273]:
+                  - generic [ref=e274]:
+                    - generic [ref=e275]: Build Less, Focus More
+                    - generic [ref=e276]: 内置
+                    - generic [ref=e277]: mixed
+                    - generic [ref=e278]: 科技
+                    - generic [ref=e279]: 中级
+                  - generic [ref=e280]: 英文段落中穿插中文说明，适合练习跨语言节奏切换。
+                  - generic [ref=e281]: 101 字 / 词 · 2 分钟 · 创建于 3月15日 08:00
+                - generic [ref=e282]:
+                  - link "练习" [ref=e283] [cursor=pointer]:
+                    - /url: /practice/product-note-bilingual?mode=practice
+                  - button "删除" [ref=e285] [cursor=pointer]
+              - generic [ref=e287]:
+                - generic [ref=e288]:
+                  - generic [ref=e289]:
+                    - generic [ref=e290]: AI 时代的写作界面
+                    - generic [ref=e291]: 内置
+                    - generic [ref=e292]: mixed
+                    - generic [ref=e293]: 科技
+                    - generic [ref=e294]: 高级
+                  - generic [ref=e295]: 包含中英混排和术语，适合验证 IME 与英文切换场景。
+                  - generic [ref=e296]: 239 字 / 词 · 2 分钟 · 创建于 3月12日 08:00
+                - generic [ref=e297]:
+                  - link "练习" [ref=e298] [cursor=pointer]:
+                    - /url: /practice/ai-writing-interface?mode=practice
+                  - button "删除" [ref=e300] [cursor=pointer]
+              - generic [ref=e302]:
+                - generic [ref=e303]:
+                  - generic [ref=e304]:
+                    - generic [ref=e305]: 雨天去博物馆
+                    - generic [ref=e306]: 内置
+                    - generic [ref=e307]: zh
+                    - generic [ref=e308]: 经典名篇
+                    - generic [ref=e309]: 中级
+                  - generic [ref=e310]: 有叙述节奏和停顿感的中文文章，适合练习长句输入。
+                  - generic [ref=e311]: 223 字 / 词 · 2 分钟 · 创建于 3月9日 08:00
+                - generic [ref=e312]:
+                  - link "练习" [ref=e313] [cursor=pointer]:
+                    - /url: /practice/museum-rain?mode=practice
+                  - button "删除" [ref=e315] [cursor=pointer]
+              - generic [ref=e317]:
+                - generic [ref=e318]:
+                  - generic [ref=e319]:
+                    - generic [ref=e320]: 深度工作的边界感
+                    - generic [ref=e321]: 内置
+                    - generic [ref=e322]: zh
+                    - generic [ref=e323]: 励志
+                    - generic [ref=e324]: 中级
+                  - generic [ref=e325]: 围绕专注与边界感展开的中文文章，适合中等篇幅练习。
+                  - generic [ref=e326]: 224 字 / 词 · 2 分钟 · 创建于 3月5日 08:00
+                - generic [ref=e327]:
+                  - link "练习" [ref=e328] [cursor=pointer]:
+                    - /url: /practice/deep-work-note?mode=practice
+                  - button "删除" [ref=e330] [cursor=pointer]
+              - generic [ref=e332]:
+                - generic [ref=e333]:
+                  - generic [ref=e334]:
+                    - generic [ref=e335]: 城市清晨的慢光
+                    - generic [ref=e336]: 内置
+                    - generic [ref=e337]: zh
+                    - generic [ref=e338]: 散文
+                    - generic [ref=e339]: 初级
+                  - generic [ref=e340]: 一篇适合入门练习的中文短文，节奏舒缓，标点与句式清晰。
+                  - generic [ref=e341]: 196 字 / 词 · 1 分钟 · 创建于 3月1日 08:00
+                - generic [ref=e342]:
+                  - link "练习" [ref=e343] [cursor=pointer]:
+                    - /url: /practice/slow-morning-city?mode=practice
+                  - button "删除" [ref=e345] [cursor=pointer]

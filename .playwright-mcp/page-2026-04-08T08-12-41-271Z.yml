@@ -1,0 +1,99 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e4]:
+      - link "ZensDaZi ZensDaZi Article Typing Studio" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img "ZensDaZi" [ref=e7]
+        - generic [ref=e8]:
+          - generic [ref=e9]: ZensDaZi
+          - generic [ref=e10]: Article Typing Studio
+      - navigation [ref=e11]:
+        - link "首页" [ref=e12] [cursor=pointer]:
+          - /url: /
+        - link "文章库" [ref=e13] [cursor=pointer]:
+          - /url: /library
+        - link "关于" [ref=e14] [cursor=pointer]:
+          - /url: /about
+        - link "练习记录" [ref=e15] [cursor=pointer]:
+          - /url: /history
+      - generic [ref=e16]:
+        - link "登录" [ref=e17] [cursor=pointer]:
+          - /url: /login
+        - button "深色" [ref=e18] [cursor=pointer]:
+          - img [ref=e19]
+          - text: 深色
+    - generic [ref=e21]:
+      - generic [ref=e22]:
+        - generic [ref=e23]:
+          - generic [ref=e24]: 面向真实文章的打字训练
+          - heading "让中文、英文和中英混排，回到真实录入场景里练。" [level=1] [ref=e25]
+          - paragraph [ref=e26]: ZensDaZi 不是随机词拼接器，而是以文章为核心的沉浸式打字练习平台。支持段落练习、全文练习、限时测试、虚拟键盘提示与历史记录分析。
+          - generic [ref=e27]:
+            - link "开始练习" [ref=e28] [cursor=pointer]:
+              - /url: /library
+            - link "文章测试" [ref=e29] [cursor=pointer]:
+              - /url: /practice/mixed-team-memo?mode=test
+            - link "了解网站" [ref=e30] [cursor=pointer]:
+              - /url: /about
+          - generic [ref=e31]:
+            - generic [ref=e32]:
+              - generic [ref=e33]: 文章练习
+              - generic [ref=e34]: 10+ 篇
+              - generic [ref=e35]: 中文 / 英文 / 混排
+            - generic [ref=e36]:
+              - generic [ref=e37]: 输入兼容
+              - generic [ref=e38]: IME Ready
+              - generic [ref=e39]: composition 上屏处理
+            - generic [ref=e40]:
+              - generic [ref=e41]: 训练方式
+              - generic [ref=e42]: Practice + Test
+              - generic [ref=e43]: 支持段落与限时模式
+        - complementary [ref=e44]:
+          - generic [ref=e45]:
+            - generic [ref=e46]:
+              - generic [ref=e47]:
+                - img [ref=e48]
+                - text: 今日目标
+              - generic [ref=e52]: 0%
+              - generic [ref=e53]: 今日已练习 0 / 20 分钟
+            - generic [ref=e54]:
+              - generic [ref=e55]:
+                - img [ref=e56]
+                - text: 积分排行榜
+              - generic [ref=e63]: 还没有可展示的排行榜数据
+              - link "查看完整榜单" [ref=e65] [cursor=pointer]:
+                - /url: /leaderboard
+      - generic [ref=e66]:
+        - generic [ref=e67]:
+          - generic [ref=e68]:
+            - heading "最近练习" [level=3] [ref=e69]:
+              - img [ref=e70]
+              - text: 最近练习
+            - paragraph [ref=e73]: 从最近结果继续，或者回到文章库挑一篇新的。
+          - generic [ref=e75]: 你还没有任何练习记录。建议先从文章库选择一篇短文开始，熟悉当前字符高亮和中文输入法兼容逻辑。
+        - generic [ref=e76]:
+          - generic [ref=e77]:
+            - heading "推荐起步文章" [level=3] [ref=e78]:
+              - img [ref=e79]
+              - text: 推荐起步文章
+            - paragraph [ref=e81]: 选择更接近真实录入节奏的文章，而不是机械短句。
+          - generic [ref=e82]:
+            - generic [ref=e83]:
+              - generic [ref=e84]:
+                - generic [ref=e85]: 团队备忘：Ship with Clarity
+                - generic [ref=e86]: 科技 · 高级 · 2 分钟
+              - link "练习" [ref=e87] [cursor=pointer]:
+                - /url: /practice/mixed-team-memo?mode=practice
+            - generic [ref=e88]:
+              - generic [ref=e89]:
+                - generic [ref=e90]: 练习的纪律
+                - generic [ref=e91]: 励志 · 高级 · 1 分钟
+              - link "练习" [ref=e92] [cursor=pointer]:
+                - /url: /practice/classic-discipline?mode=practice
+            - generic [ref=e93]:
+              - generic [ref=e94]:
+                - generic [ref=e95]: Systems Need Rhythm
+                - generic [ref=e96]: 科技 · 中级 · 2 分钟
+              - link "练习" [ref=e97] [cursor=pointer]:
+                - /url: /practice/systems-and-rhythm?mode=practice
+  - alert [ref=e98]

@@ -1,0 +1,176 @@
+- generic [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - link "ZensDaZi ZensDaZi Article Typing Studio" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - img "ZensDaZi" [ref=e6]
+        - generic [ref=e7]:
+          - generic [ref=e8]: ZensDaZi
+          - generic [ref=e9]: Article Typing Studio
+      - navigation [ref=e10]:
+        - link "首页" [ref=e11] [cursor=pointer]:
+          - /url: /
+        - link "文章库" [ref=e12] [cursor=pointer]:
+          - /url: /library
+        - link "练习记录" [ref=e13] [cursor=pointer]:
+          - /url: /history
+        - link "文章管理" [ref=e14] [cursor=pointer]:
+          - /url: /admin/articles
+      - button "深色" [ref=e15] [cursor=pointer]:
+        - img [ref=e16]
+        - text: 深色
+    - generic [ref=e18]:
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - link "返回文章库" [ref=e21] [cursor=pointer]:
+            - /url: /library
+            - img [ref=e22]
+            - text: 返回文章库
+          - generic [ref=e24]: 散文
+          - generic [ref=e25]: 初级
+          - generic [ref=e26]: 中文
+        - generic [ref=e27]:
+          - link "历史记录" [ref=e28] [cursor=pointer]:
+            - /url: /history
+            - img [ref=e29]
+            - text: 历史记录
+          - button "切换文章" [ref=e33] [cursor=pointer]:
+            - img [ref=e34]
+            - text: 切换文章
+      - generic [ref=e38]:
+        - generic [ref=e40]:
+          - generic [ref=e41]:
+            - generic [ref=e42]: 文章练习
+            - generic [ref=e43]: 按文章完成
+            - generic [ref=e44]: 第 1 / 3 段
+            - generic [ref=e45]:
+              - img [ref=e46]
+              - text: 输入中
+          - heading "城市清晨的慢光" [level=1] [ref=e49]
+        - generic [ref=e50]:
+          - generic [ref=e51]:
+            - generic [ref=e52]:
+              - img [ref=e53]
+              - text: 已用时
+            - generic [ref=e56]: 00:00
+          - generic [ref=e57]:
+            - generic [ref=e58]:
+              - img [ref=e59]
+              - text: 速度
+            - generic [ref=e62]: 0 CPM
+          - generic [ref=e63]:
+            - generic [ref=e64]:
+              - img [ref=e65]
+              - text: 准确率
+            - generic [ref=e69]: 0.0%
+          - generic [ref=e70]:
+            - generic [ref=e71]:
+              - img [ref=e72]
+              - text: 错误数
+            - generic [ref=e74]: "0"
+          - generic [ref=e75]:
+            - generic [ref=e76]:
+              - img [ref=e77]
+              - text: 进度
+            - generic [ref=e81]: 0%
+      - generic [ref=e82]:
+        - generic [ref=e83]:
+          - generic [ref=e179]:
+            - textbox "文章打字输入" [active] [ref=e180]
+            - generic [ref=e181]:
+              - generic [ref=e182]:
+                - paragraph [ref=e183]: 天刚亮的时候，街道还没有完全醒来。清洁车沿着路边缓慢前行，轮胎碾过潮湿的地面，发出很轻的声响。早餐店的蒸汽从玻璃窗后面冒出来，空气里有豆浆和面包的味道。
+                - paragraph [ref=e184]: 很多人以为效率来自不断催促自己，其实稳定往往比急切更有力量。一个人如果能在清晨给自己十分钟，整理桌面、确认今天最重要的一件事，再开始真正的工作，整天的节奏都会变得清楚。
+                - paragraph [ref=e185]: 这段安静的时间，看上去没有产出，却像是在心里铺平道路。等城市完全喧闹起来，真正需要专注的人，反而已经进入状态了。
+              - generic: 点击文字区域开始输入。中文输入以最终上屏字符为准，支持退格修正与实时统计。
+          - generic [ref=e91]:
+            - generic [ref=e92]:
+              - button "重来" [ref=e93] [cursor=pointer]:
+                - img [ref=e94]
+                - text: 重来
+              - button "暂停" [ref=e99] [cursor=pointer]:
+                - img [ref=e100]
+                - text: 暂停
+              - button "隐藏键盘" [ref=e103] [cursor=pointer]:
+                - img [ref=e104]
+                - text: 隐藏键盘
+              - button "专注模式" [ref=e106] [cursor=pointer]:
+                - img [ref=e107]
+                - text: 专注模式
+              - button "深色" [ref=e109] [cursor=pointer]:
+                - img [ref=e110]
+                - text: 深色
+            - generic [ref=e112]:
+              - generic [ref=e113]:
+                - generic [ref=e114]:
+                  - img [ref=e115]
+                  - text: 练习范围
+                - generic [ref=e118]:
+                  - button "全文" [ref=e119] [cursor=pointer]
+                  - button "单段" [ref=e120] [cursor=pointer]
+              - generic [ref=e121]:
+                - generic [ref=e122]: 段落选择
+                - combobox [ref=e123]:
+                  - option "第 1 段" [selected]
+                  - option "第 2 段"
+                  - option "第 3 段"
+              - generic [ref=e124]:
+                - generic [ref=e125]:
+                  - img [ref=e126]
+                  - text: 高亮模式
+                - generic [ref=e129]:
+                  - button "逐字" [ref=e130] [cursor=pointer]
+                  - button "段落" [ref=e131] [cursor=pointer]
+              - generic [ref=e132]:
+                - generic [ref=e133]: 自动切段
+                - button "已开启" [ref=e134] [cursor=pointer]
+              - generic [ref=e135]:
+                - generic [ref=e136]:
+                  - img [ref=e137]
+                  - text: 阅读参数
+                - generic [ref=e139]:
+                  - generic [ref=e140]:
+                    - generic [ref=e141]: 字号
+                    - generic [ref=e142]:
+                      - button "A-" [ref=e143] [cursor=pointer]
+                      - button "A+" [ref=e144] [cursor=pointer]
+                  - generic [ref=e145]:
+                    - generic [ref=e146]: 行高
+                    - generic [ref=e147]:
+                      - button "紧凑" [ref=e148] [cursor=pointer]
+                      - button "宽松" [ref=e149] [cursor=pointer]
+          - generic [ref=e150]:
+            - generic [ref=e151]:
+              - generic [ref=e152]:
+                - generic [ref=e153]: 虚拟键盘 / 指法提示
+                - generic [ref=e154]: 当前字符建议通过输入法完成上屏。
+              - generic [ref=e155]:
+                - button "指法提示" [ref=e156] [cursor=pointer]
+                - button "左右手分区" [ref=e157] [cursor=pointer]
+            - generic [ref=e158]: 中文字符没有固定物理按键映射，此处更适合作为上屏辅助提示。建议保持输入法候选栏稳定，关注当前字符、标点与空格的准确率。
+        - generic [ref=e159]:
+          - generic [ref=e160]:
+            - generic [ref=e161]:
+              - heading "文章说明" [level=3] [ref=e162]:
+                - img [ref=e163]
+                - text: 文章说明
+              - paragraph [ref=e165]: 一篇适合入门练习的中文短文，节奏舒缓，标点与句式清晰。
+            - generic [ref=e166]:
+              - text: 作者：ZensDaZi Studio
+              - text: 来源：本地示例文章库
+              - text: 预计练习时长：1 分钟
+          - generic [ref=e167]:
+            - generic [ref=e168]:
+              - heading "当前状态" [level=3] [ref=e169]:
+                - img [ref=e170]
+                - text: 当前状态
+              - paragraph [ref=e172]: 实时指标与快捷键摘要。
+            - generic [ref=e173]:
+              - generic [ref=e174]: 当前准确率：0.0%
+              - generic [ref=e175]: 速度：0 CPM / 0 WPM
+              - generic [ref=e176]: 已用时：00:00
+              - generic [ref=e177]:
+                - text: Tab：重来
+                - text: Esc：暂停 / 继续
+                - text: Ctrl/Cmd + K：切换文章
+  - alert [ref=e178]

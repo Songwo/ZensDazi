@@ -1,0 +1,41 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e4]:
+      - link "ZensDaZi ZensDaZi Article Typing Studio" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img "ZensDaZi" [ref=e7]
+        - generic [ref=e8]:
+          - generic [ref=e9]: ZensDaZi
+          - generic [ref=e10]: Article Typing Studio
+      - navigation [ref=e11]:
+        - link "首页" [ref=e12] [cursor=pointer]:
+          - /url: /
+        - link "文章库" [ref=e13] [cursor=pointer]:
+          - /url: /library
+        - link "关于" [ref=e14] [cursor=pointer]:
+          - /url: /about
+        - link "练习记录" [ref=e15] [cursor=pointer]:
+          - /url: /history
+      - generic [ref=e16]:
+        - link "登录" [ref=e17] [cursor=pointer]:
+          - /url: /login
+        - button "深色" [ref=e18] [cursor=pointer]:
+          - img [ref=e19]
+          - text: 深色
+    - generic [ref=e21]:
+      - generic [ref=e22]:
+        - generic [ref=e23]: Sign In
+        - heading "登录 ZensDaZi，同步你的练习进度" [level=1] [ref=e24]
+        - paragraph [ref=e25]: 登录后可以逐步开启跨设备同步、实时排行榜、积分激励和个性化学习档案。现在先接入统一账号体系，为后续多用户功能打底。
+      - generic [ref=e26]:
+        - generic [ref=e27]:
+          - heading "选择登录方式" [level=3] [ref=e28]
+          - paragraph [ref=e29]: 支持 GitHub 和 linux.do 统一登录。
+        - generic [ref=e30]:
+          - button "使用 GitHub 登录" [ref=e32] [cursor=pointer]:
+            - img [ref=e33]
+            - text: 使用 GitHub 登录
+          - button "使用 linux.do 登录" [ref=e37] [cursor=pointer]:
+            - img [ref=e38]
+            - text: 使用 linux.do 登录
+  - alert [ref=e41]

@@ -1,0 +1,170 @@
+- generic [active] [ref=e1]:
+  - main [ref=e729]:
+    - generic [ref=e731]:
+      - link "ZensDaZi ZensDaZi Article Typing Studio" [ref=e732] [cursor=pointer]:
+        - /url: /
+        - img "ZensDaZi" [ref=e734]
+        - generic [ref=e735]:
+          - generic [ref=e736]: ZensDaZi
+          - generic [ref=e737]: Article Typing Studio
+      - navigation [ref=e738]:
+        - link "首页" [ref=e739] [cursor=pointer]:
+          - /url: /
+        - link "文章库" [ref=e740] [cursor=pointer]:
+          - /url: /library
+        - link "关于" [ref=e741] [cursor=pointer]:
+          - /url: /about
+        - link "练习记录" [ref=e742] [cursor=pointer]:
+          - /url: /history
+      - generic [ref=e743]:
+        - link "登录" [ref=e744] [cursor=pointer]:
+          - /url: /login
+        - button "深色" [ref=e745] [cursor=pointer]:
+          - img [ref=e746]
+          - text: 深色
+    - generic [ref=e749]:
+      - generic [ref=e752]:
+        - generic [ref=e753]:
+          - generic [ref=e755]: Scene 01 · 面向真实文章的打字训练
+          - generic [ref=e756]:
+            - generic [ref=e757]:
+              - generic [ref=e758]: 让中文、英文和
+              - generic [ref=e759]: 中英混排
+            - generic [ref=e761]: 回到真实录入场景里练。
+          - paragraph [ref=e762]: ZensDaZi 不再让练习停留在随机词拼接，而是把阅读、录入、节奏控制和中英切换重新放回同一个真实场景里。你看到的不只是字符，而是一整段需要稳定完成的内容流。
+          - generic [ref=e763]:
+            - link "开始练习" [ref=e765] [cursor=pointer]:
+              - /url: /library
+            - link "文章测试" [ref=e767] [cursor=pointer]:
+              - /url: /practice/mixed-team-memo?mode=test
+            - link "了解网站" [ref=e769] [cursor=pointer]:
+              - /url: /about
+          - generic [ref=e770]:
+            - generic [ref=e771]:
+              - generic [ref=e772]: 文章练习
+              - generic [ref=e773]: 10+ 篇
+              - generic [ref=e774]: 中文 / English / Mixed
+            - generic [ref=e775]:
+              - generic [ref=e776]: 输入兼容
+              - generic [ref=e777]: IME Ready
+              - generic [ref=e778]: 组合输入与上屏代理
+            - generic [ref=e779]:
+              - generic [ref=e780]: 练习方式
+              - generic [ref=e781]: Practice + Test
+              - generic [ref=e782]: 整篇 / 指定段落 / 限时
+        - complementary [ref=e783]:
+          - generic [ref=e785]:
+            - generic [ref=e786]:
+              - generic [ref=e787]:
+                - generic [ref=e788]: Typing Cinema
+                - generic [ref=e789]: 真实录入的动态预演
+              - generic [ref=e790]: Live
+            - generic [ref=e791]:
+              - generic [ref=e792]:
+                - generic [ref=e793]:
+                  - generic [ref=e794]: 中文段落
+                  - generic [ref=e795]: 78%
+                - generic [ref=e796]: 团队备忘：Ship with Clarity
+              - generic [ref=e799]:
+                - generic [ref=e800]:
+                  - generic [ref=e801]: English Flow
+                  - generic [ref=e802]: 63%
+                - generic [ref=e803]: 练习的纪律
+              - generic [ref=e806]:
+                - generic [ref=e807]:
+                  - generic [ref=e808]: Mixed Rhythm
+                  - generic [ref=e809]: 86%
+                - generic [ref=e810]: Systems Need Rhythm
+          - generic [ref=e813]:
+            - generic [ref=e814]:
+              - generic [ref=e815]:
+                - generic [ref=e816]: 今日目标
+                - generic [ref=e817]: 0%
+                - generic [ref=e818]: 今日已练习 0 / 20 分钟
+              - generic [ref=e821]: Goal
+            - generic [ref=e823]:
+              - img [ref=e824]
+              - text: Session Pulse
+      - generic [ref=e834]:
+        - generic [ref=e835]:
+          - generic [ref=e836]:
+            - heading "最近练习" [level=3] [ref=e837]:
+              - img [ref=e838]
+              - text: 最近练习
+            - paragraph [ref=e841]: 从最近结果直接续练，或者回到文章库切到一篇新的文章。
+          - generic [ref=e843]: 你还没有任何练习记录。建议先从文章库挑一篇短文，让当前字符高亮、真实段落输入和中英切换一起进入状态。
+        - generic [ref=e844]:
+          - generic [ref=e845]:
+            - heading "推荐起步文章" [level=3] [ref=e846]:
+              - img [ref=e847]
+              - text: 推荐起步文章
+            - paragraph [ref=e849]: 先练节奏清晰、停顿自然的文章，再逐步切到更长、更复杂的混排内容。
+          - generic [ref=e850]:
+            - generic [ref=e852]:
+              - generic [ref=e853]:
+                - generic [ref=e854]: 团队备忘：Ship with Clarity
+                - generic [ref=e855]: 科技 · 高级 · 2 分钟
+                - generic [ref=e856]: 包含英文句子与中文解释，适合高级混排练习。
+              - link "练习" [ref=e858] [cursor=pointer]:
+                - /url: /practice/mixed-team-memo?mode=practice
+            - generic [ref=e860]:
+              - generic [ref=e861]:
+                - generic [ref=e862]: 练习的纪律
+                - generic [ref=e863]: 励志 · 高级 · 1 分钟
+                - generic [ref=e864]: 适合较长时间训练的中文文章，强调节奏与复盘。
+              - link "练习" [ref=e866] [cursor=pointer]:
+                - /url: /practice/classic-discipline?mode=practice
+            - generic [ref=e868]:
+              - generic [ref=e869]:
+                - generic [ref=e870]: Systems Need Rhythm
+                - generic [ref=e871]: 科技 · 中级 · 2 分钟
+                - generic [ref=e872]: 更偏专业表达的英文文章，适合中级用户测试稳定速度。
+              - link "练习" [ref=e874] [cursor=pointer]:
+                - /url: /practice/systems-and-rhythm?mode=practice
+      - generic [ref=e875]:
+        - generic [ref=e876]:
+          - generic [ref=e877]:
+            - generic [ref=e878]:
+              - generic [ref=e879]:
+                - img [ref=e880]
+                - text: 最近浏览的文章轨迹
+              - generic [ref=e882]: 把最近看过的文章串成一条动态轨迹，下一次回来可以直接接着练。
+            - generic [ref=e883]: Drift
+          - generic [ref=e885]:
+            - link "团队备忘：Ship with Clarity" [ref=e886] [cursor=pointer]:
+              - /url: /practice/mixed-team-memo?mode=practice
+            - link "练习的纪律" [ref=e887] [cursor=pointer]:
+              - /url: /practice/classic-discipline?mode=practice
+            - link "Systems Need Rhythm" [ref=e888] [cursor=pointer]:
+              - /url: /practice/systems-and-rhythm?mode=practice
+            - link "团队备忘：Ship with Clarity" [ref=e889] [cursor=pointer]:
+              - /url: /practice/mixed-team-memo?mode=practice
+            - link "练习的纪律" [ref=e890] [cursor=pointer]:
+              - /url: /practice/classic-discipline?mode=practice
+            - link "Systems Need Rhythm" [ref=e891] [cursor=pointer]:
+              - /url: /practice/systems-and-rhythm?mode=practice
+        - generic [ref=e892]:
+          - generic [ref=e893]:
+            - generic [ref=e894]:
+              - generic [ref=e895]:
+                - img [ref=e896]
+                - text: 积分排行榜
+              - generic [ref=e902]: 关注稳定练习的积累，而不是只盯一次性爆发的速度。
+            - link "查看完整榜单" [ref=e903] [cursor=pointer]:
+              - /url: /leaderboard
+          - generic [ref=e906]:
+            - generic [ref=e907]:
+              - generic [ref=e908]: "#1 Song"
+              - generic [ref=e909]: 33 分 · 最佳 41 CPM · 连续 1 天
+            - img [ref=e910]
+      - generic [ref=e914]:
+        - generic [ref=e915]:
+          - img [ref=e916]
+          - text: 高频练习信号
+        - generic [ref=e920]: 真实段落节奏
+        - generic [ref=e921]: 中文输入法兼容
+        - generic [ref=e922]: English sentence flow
+        - generic [ref=e923]: 中英混排切换
+        - generic [ref=e924]: 段落与整篇双模式
+        - generic [ref=e925]: 结果分析与历史回放
+  - alert [ref=e200]

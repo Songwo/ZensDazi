@@ -1,0 +1,440 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - link "ZensDaZi ZensDaZi Article Typing Studio" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - img "ZensDaZi" [ref=e6]
+        - generic [ref=e7]:
+          - generic [ref=e8]: ZensDaZi
+          - generic [ref=e9]: Article Typing Studio
+      - navigation [ref=e10]:
+        - link "首页" [ref=e11] [cursor=pointer]:
+          - /url: /
+        - link "文章库" [ref=e12] [cursor=pointer]:
+          - /url: /library
+        - link "练习记录" [ref=e13] [cursor=pointer]:
+          - /url: /history
+        - link "文章管理" [ref=e14] [cursor=pointer]:
+          - /url: /admin/articles
+      - button "深色" [ref=e15] [cursor=pointer]:
+        - img [ref=e16]
+        - text: 深色
+    - generic [ref=e18]:
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]: 文章型打字训练
+          - heading "从随机词切换到真实文章，练的是输入，更是节奏。" [level=1] [ref=e23]
+          - paragraph [ref=e24]: 筛选中文、英文和中英混排内容，按难度与篇幅安排练习。支持收藏、自定义导入、练习记录回看和测试模式切换。
+          - link "管理数据库文章" [ref=e26] [cursor=pointer]:
+            - /url: /admin/articles
+        - generic [ref=e27]:
+          - generic [ref=e28]: 最近练习
+          - generic [ref=e30]: 还没有最近记录，先挑一篇文章开始。
+      - generic [ref=e31]:
+        - generic [ref=e32]:
+          - generic [ref=e33]:
+            - generic [ref=e34]:
+              - heading "文章筛选" [level=3] [ref=e35]:
+                - img [ref=e36]
+                - text: 文章筛选
+              - paragraph [ref=e38]: 针对语言、分类、难度和字数做组合筛选。
+            - generic [ref=e39]:
+              - generic [ref=e40]:
+                - img
+                - textbox [ref=e41]:
+                  - /placeholder: 搜索文章标题、作者、描述
+              - combobox [ref=e42]:
+                - option "全部语言" [selected]
+                - option "中文"
+                - option "英文"
+                - option "中英混排"
+              - combobox [ref=e43]:
+                - option "全部分类" [selected]
+                - option "散文"
+                - option "新闻"
+                - option "科技"
+                - option "励志"
+                - option "经典名篇"
+                - option "自定义"
+              - combobox [ref=e44]:
+                - option "全部难度" [selected]
+                - option "初级"
+                - option "中级"
+                - option "高级"
+              - combobox [ref=e45]:
+                - option "全部篇幅" [selected]
+                - option "短文"
+                - option "中篇"
+                - option "长文"
+            - generic [ref=e46]:
+              - button "仅看收藏" [ref=e47] [cursor=pointer]
+              - button "重置筛选" [ref=e48] [cursor=pointer]
+          - generic [ref=e49]:
+            - generic [ref=e51]:
+              - generic [ref=e52]:
+                - generic [ref=e53]:
+                  - generic [ref=e54]:
+                    - generic [ref=e55]: 中英混排
+                    - generic [ref=e56]: 科技
+                    - generic [ref=e57]: 高级
+                  - heading "团队备忘：Ship with Clarity" [level=3] [ref=e58]
+                  - paragraph [ref=e59]: 包含英文句子与中文解释，适合高级混排练习。
+                - button "收藏文章" [ref=e60] [cursor=pointer]:
+                  - img [ref=e61]
+              - generic [ref=e63]:
+                - generic [ref=e64]:
+                  - img [ref=e65]
+                  - generic [ref=e68]: 115 字 / 词
+                - generic [ref=e69]:
+                  - img [ref=e70]
+                  - generic [ref=e73]: 约 2 分钟
+                - generic [ref=e74]:
+                  - img [ref=e75]
+                  - generic [ref=e79]: 短文
+                - generic [ref=e80]:
+                  - img [ref=e81]
+                  - generic [ref=e83]: ZensDaZi Studio
+              - generic [ref=e84]:
+                - link "开始练习" [ref=e85] [cursor=pointer]:
+                  - /url: /practice/mixed-team-memo?mode=practice
+                  - img [ref=e86]
+                  - text: 开始练习
+                - link "开始测试" [ref=e88] [cursor=pointer]:
+                  - /url: /practice/mixed-team-memo?mode=test
+                  - img [ref=e89]
+                  - text: 开始测试
+            - generic [ref=e93]:
+              - generic [ref=e94]:
+                - generic [ref=e95]:
+                  - generic [ref=e96]:
+                    - generic [ref=e97]: 中文
+                    - generic [ref=e98]: 励志
+                    - generic [ref=e99]: 高级
+                  - heading "练习的纪律" [level=3] [ref=e100]
+                  - paragraph [ref=e101]: 适合较长时间训练的中文文章，强调节奏与复盘。
+                - button "收藏文章" [ref=e102] [cursor=pointer]:
+                  - img [ref=e103]
+              - generic [ref=e105]:
+                - generic [ref=e106]:
+                  - img [ref=e107]
+                  - generic [ref=e110]: 201 字 / 词
+                - generic [ref=e111]:
+                  - img [ref=e112]
+                  - generic [ref=e115]: 约 1 分钟
+                - generic [ref=e116]:
+                  - img [ref=e117]
+                  - generic [ref=e121]: 中篇
+                - generic [ref=e122]:
+                  - img [ref=e123]
+                  - generic [ref=e125]: ZensDaZi Studio
+              - generic [ref=e126]:
+                - link "开始练习" [ref=e127] [cursor=pointer]:
+                  - /url: /practice/classic-discipline?mode=practice
+                  - img [ref=e128]
+                  - text: 开始练习
+                - link "开始测试" [ref=e130] [cursor=pointer]:
+                  - /url: /practice/classic-discipline?mode=test
+                  - img [ref=e131]
+                  - text: 开始测试
+            - generic [ref=e135]:
+              - generic [ref=e136]:
+                - generic [ref=e137]:
+                  - generic [ref=e138]:
+                    - generic [ref=e139]: English
+                    - generic [ref=e140]: 科技
+                    - generic [ref=e141]: 中级
+                  - heading "Systems Need Rhythm" [level=3] [ref=e142]
+                  - paragraph [ref=e143]: 更偏专业表达的英文文章，适合中级用户测试稳定速度。
+                - button "收藏文章" [ref=e144] [cursor=pointer]:
+                  - img [ref=e145]
+              - generic [ref=e147]:
+                - generic [ref=e148]:
+                  - img [ref=e149]
+                  - generic [ref=e152]: 83 字 / 词
+                - generic [ref=e153]:
+                  - img [ref=e154]
+                  - generic [ref=e157]: 约 2 分钟
+                - generic [ref=e158]:
+                  - img [ref=e159]
+                  - generic [ref=e163]: 短文
+                - generic [ref=e164]:
+                  - img [ref=e165]
+                  - generic [ref=e167]: ZensDaZi Studio
+              - generic [ref=e168]:
+                - link "开始练习" [ref=e169] [cursor=pointer]:
+                  - /url: /practice/systems-and-rhythm?mode=practice
+                  - img [ref=e170]
+                  - text: 开始练习
+                - link "开始测试" [ref=e172] [cursor=pointer]:
+                  - /url: /practice/systems-and-rhythm?mode=test
+                  - img [ref=e173]
+                  - text: 开始测试
+            - generic [ref=e177]:
+              - generic [ref=e178]:
+                - generic [ref=e179]:
+                  - generic [ref=e180]:
+                    - generic [ref=e181]: English
+                    - generic [ref=e182]: 散文
+                    - generic [ref=e183]: 初级
+                  - heading "Evening Notes in a Library" [level=3] [ref=e184]
+                  - paragraph [ref=e185]: 适合英文入门训练的短文，单词常见，段落清楚。
+                - button "收藏文章" [ref=e186] [cursor=pointer]:
+                  - img [ref=e187]
+              - generic [ref=e189]:
+                - generic [ref=e190]:
+                  - img [ref=e191]
+                  - generic [ref=e194]: 97 字 / 词
+                - generic [ref=e195]:
+                  - img [ref=e196]
+                  - generic [ref=e199]: 约 3 分钟
+                - generic [ref=e200]:
+                  - img [ref=e201]
+                  - generic [ref=e205]: 短文
+                - generic [ref=e206]:
+                  - img [ref=e207]
+                  - generic [ref=e209]: ZensDaZi Studio
+              - generic [ref=e210]:
+                - link "开始练习" [ref=e211] [cursor=pointer]:
+                  - /url: /practice/library-evening-english?mode=practice
+                  - img [ref=e212]
+                  - text: 开始练习
+                - link "开始测试" [ref=e214] [cursor=pointer]:
+                  - /url: /practice/library-evening-english?mode=test
+                  - img [ref=e215]
+                  - text: 开始测试
+            - generic [ref=e219]:
+              - generic [ref=e220]:
+                - generic [ref=e221]:
+                  - generic [ref=e222]:
+                    - generic [ref=e223]: 中文
+                    - generic [ref=e224]: 新闻
+                    - generic [ref=e225]: 中级
+                  - heading "绿色算力观察" [level=3] [ref=e226]
+                  - paragraph [ref=e227]: 新闻体裁中文文章，句式规整，适合测试模式。
+                - button "收藏文章" [ref=e228] [cursor=pointer]:
+                  - img [ref=e229]
+              - generic [ref=e231]:
+                - generic [ref=e232]:
+                  - img [ref=e233]
+                  - generic [ref=e236]: 180 字 / 词
+                - generic [ref=e237]:
+                  - img [ref=e238]
+                  - generic [ref=e241]: 约 1 分钟
+                - generic [ref=e242]:
+                  - img [ref=e243]
+                  - generic [ref=e247]: 中篇
+                - generic [ref=e248]:
+                  - img [ref=e249]
+                  - generic [ref=e251]: ZensDaZi Studio
+              - generic [ref=e252]:
+                - link "开始练习" [ref=e253] [cursor=pointer]:
+                  - /url: /practice/news-green-computing?mode=practice
+                  - img [ref=e254]
+                  - text: 开始练习
+                - link "开始测试" [ref=e256] [cursor=pointer]:
+                  - /url: /practice/news-green-computing?mode=test
+                  - img [ref=e257]
+                  - text: 开始测试
+            - generic [ref=e261]:
+              - generic [ref=e262]:
+                - generic [ref=e263]:
+                  - generic [ref=e264]:
+                    - generic [ref=e265]: 中英混排
+                    - generic [ref=e266]: 科技
+                    - generic [ref=e267]: 中级
+                  - heading "Build Less, Focus More" [level=3] [ref=e268]
+                  - paragraph [ref=e269]: 英文段落中穿插中文说明，适合练习跨语言节奏切换。
+                - button "收藏文章" [ref=e270] [cursor=pointer]:
+                  - img [ref=e271]
+              - generic [ref=e273]:
+                - generic [ref=e274]:
+                  - img [ref=e275]
+                  - generic [ref=e278]: 101 字 / 词
+                - generic [ref=e279]:
+                  - img [ref=e280]
+                  - generic [ref=e283]: 约 2 分钟
+                - generic [ref=e284]:
+                  - img [ref=e285]
+                  - generic [ref=e289]: 短文
+                - generic [ref=e290]:
+                  - img [ref=e291]
+                  - generic [ref=e293]: ZensDaZi Studio
+              - generic [ref=e294]:
+                - link "开始练习" [ref=e295] [cursor=pointer]:
+                  - /url: /practice/product-note-bilingual?mode=practice
+                  - img [ref=e296]
+                  - text: 开始练习
+                - link "开始测试" [ref=e298] [cursor=pointer]:
+                  - /url: /practice/product-note-bilingual?mode=test
+                  - img [ref=e299]
+                  - text: 开始测试
+            - generic [ref=e303]:
+              - generic [ref=e304]:
+                - generic [ref=e305]:
+                  - generic [ref=e306]:
+                    - generic [ref=e307]: 中英混排
+                    - generic [ref=e308]: 科技
+                    - generic [ref=e309]: 高级
+                  - heading "AI 时代的写作界面" [level=3] [ref=e310]
+                  - paragraph [ref=e311]: 包含中英混排和术语，适合验证 IME 与英文切换场景。
+                - button "收藏文章" [ref=e312] [cursor=pointer]:
+                  - img [ref=e313]
+              - generic [ref=e315]:
+                - generic [ref=e316]:
+                  - img [ref=e317]
+                  - generic [ref=e320]: 239 字 / 词
+                - generic [ref=e321]:
+                  - img [ref=e322]
+                  - generic [ref=e325]: 约 2 分钟
+                - generic [ref=e326]:
+                  - img [ref=e327]
+                  - generic [ref=e331]: 中篇
+                - generic [ref=e332]:
+                  - img [ref=e333]
+                  - generic [ref=e335]: ZensDaZi Studio
+              - generic [ref=e336]:
+                - link "开始练习" [ref=e337] [cursor=pointer]:
+                  - /url: /practice/ai-writing-interface?mode=practice
+                  - img [ref=e338]
+                  - text: 开始练习
+                - link "开始测试" [ref=e340] [cursor=pointer]:
+                  - /url: /practice/ai-writing-interface?mode=test
+                  - img [ref=e341]
+                  - text: 开始测试
+            - generic [ref=e345]:
+              - generic [ref=e346]:
+                - generic [ref=e347]:
+                  - generic [ref=e348]:
+                    - generic [ref=e349]: 中文
+                    - generic [ref=e350]: 经典名篇
+                    - generic [ref=e351]: 中级
+                  - heading "雨天去博物馆" [level=3] [ref=e352]
+                  - paragraph [ref=e353]: 有叙述节奏和停顿感的中文文章，适合练习长句输入。
+                - button "收藏文章" [ref=e354] [cursor=pointer]:
+                  - img [ref=e355]
+              - generic [ref=e357]:
+                - generic [ref=e358]:
+                  - img [ref=e359]
+                  - generic [ref=e362]: 223 字 / 词
+                - generic [ref=e363]:
+                  - img [ref=e364]
+                  - generic [ref=e367]: 约 2 分钟
+                - generic [ref=e368]:
+                  - img [ref=e369]
+                  - generic [ref=e373]: 中篇
+                - generic [ref=e374]:
+                  - img [ref=e375]
+                  - generic [ref=e377]: ZensDaZi Studio
+              - generic [ref=e378]:
+                - link "开始练习" [ref=e379] [cursor=pointer]:
+                  - /url: /practice/museum-rain?mode=practice
+                  - img [ref=e380]
+                  - text: 开始练习
+                - link "开始测试" [ref=e382] [cursor=pointer]:
+                  - /url: /practice/museum-rain?mode=test
+                  - img [ref=e383]
+                  - text: 开始测试
+            - generic [ref=e387]:
+              - generic [ref=e388]:
+                - generic [ref=e389]:
+                  - generic [ref=e390]:
+                    - generic [ref=e391]: 中文
+                    - generic [ref=e392]: 励志
+                    - generic [ref=e393]: 中级
+                  - heading "深度工作的边界感" [level=3] [ref=e394]
+                  - paragraph [ref=e395]: 围绕专注与边界感展开的中文文章，适合中等篇幅练习。
+                - button "收藏文章" [ref=e396] [cursor=pointer]:
+                  - img [ref=e397]
+              - generic [ref=e399]:
+                - generic [ref=e400]:
+                  - img [ref=e401]
+                  - generic [ref=e404]: 224 字 / 词
+                - generic [ref=e405]:
+                  - img [ref=e406]
+                  - generic [ref=e409]: 约 2 分钟
+                - generic [ref=e410]:
+                  - img [ref=e411]
+                  - generic [ref=e415]: 中篇
+                - generic [ref=e416]:
+                  - img [ref=e417]
+                  - generic [ref=e419]: ZensDaZi Studio
+              - generic [ref=e420]:
+                - link "开始练习" [ref=e421] [cursor=pointer]:
+                  - /url: /practice/deep-work-note?mode=practice
+                  - img [ref=e422]
+                  - text: 开始练习
+                - link "开始测试" [ref=e424] [cursor=pointer]:
+                  - /url: /practice/deep-work-note?mode=test
+                  - img [ref=e425]
+                  - text: 开始测试
+            - generic [ref=e429]:
+              - generic [ref=e430]:
+                - generic [ref=e431]:
+                  - generic [ref=e432]:
+                    - generic [ref=e433]: 中文
+                    - generic [ref=e434]: 散文
+                    - generic [ref=e435]: 初级
+                  - heading "城市清晨的慢光" [level=3] [ref=e436]
+                  - paragraph [ref=e437]: 一篇适合入门练习的中文短文，节奏舒缓，标点与句式清晰。
+                - button "收藏文章" [ref=e438] [cursor=pointer]:
+                  - img [ref=e439]
+              - generic [ref=e441]:
+                - generic [ref=e442]:
+                  - img [ref=e443]
+                  - generic [ref=e446]: 196 字 / 词
+                - generic [ref=e447]:
+                  - img [ref=e448]
+                  - generic [ref=e451]: 约 1 分钟
+                - generic [ref=e452]:
+                  - img [ref=e453]
+                  - generic [ref=e457]: 中篇
+                - generic [ref=e458]:
+                  - img [ref=e459]
+                  - generic [ref=e461]: ZensDaZi Studio
+              - generic [ref=e462]:
+                - link "开始练习" [ref=e463] [cursor=pointer]:
+                  - /url: /practice/slow-morning-city?mode=practice
+                  - img [ref=e464]
+                  - text: 开始练习
+                - link "开始测试" [ref=e466] [cursor=pointer]:
+                  - /url: /practice/slow-morning-city?mode=test
+                  - img [ref=e467]
+                  - text: 开始测试
+        - generic [ref=e471]:
+          - generic [ref=e472]:
+            - heading "自定义文章" [level=3] [ref=e473]
+            - paragraph [ref=e474]: 粘贴真实文章、讲义、笔记，或导入 txt / markdown 开始练习。
+          - generic [ref=e475]:
+            - generic [ref=e476]:
+              - generic [ref=e477]: 标题
+              - textbox [ref=e478]: 我的自定义文章
+            - generic [ref=e479]:
+              - generic [ref=e480]:
+                - generic [ref=e481]: 作者
+                - textbox [ref=e482]: 本地导入
+              - generic [ref=e483]:
+                - generic [ref=e484]: 难度
+                - combobox [ref=e485]:
+                  - option "初级"
+                  - option "中级" [selected]
+                  - option "高级"
+            - generic [ref=e486]:
+              - generic [ref=e487]: 语言
+              - combobox [ref=e488]:
+                - option "中文" [selected]
+                - option "英文"
+                - option "中英混排"
+            - generic [ref=e489]:
+              - generic [ref=e490]: 简介
+              - textbox [ref=e491]: 来自本地粘贴或 txt / markdown 文件。
+            - generic [ref=e492]:
+              - generic [ref=e493]: 正文
+              - textbox [ref=e494]: 在这里粘贴你自己的文章内容。 支持 txt / markdown 文本导入。系统会将空行解析为段落，方便进行单段练习与全文练习。
+            - generic [ref=e495]:
+              - button "保存到文章库" [ref=e496] [cursor=pointer]:
+                - img [ref=e497]
+                - text: 保存到文章库
+              - button "导入 txt / md" [ref=e498] [cursor=pointer]:
+                - img [ref=e499]
+                - text: 导入 txt / md
+  - alert [ref=e503]
